@@ -43,7 +43,3 @@ As rationalizing emotional appraisals with natural language is a novel task, we 
 [![License: CC BY-NC 4.0](https://img.shields.io/badge/License-CC%20BY--NC%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc/4.0/)
 
 This dataset and the accompanying materials in this repository are licensed under the [Creative Commons Attribution-NonCommercial 4.0 International License (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/). See [LICENSE](LICENSE) for the full license text.
-
-[![ClustrMaps Tracker](https://www.clustrmaps.com/map_v2.png?d=hscvcJEH3ZC7uj3MYaSB93PHb_T-Uw_QGE88O-cQIq4&cl=ffffff)](https://clustrmaps.com/site/1bwuc)
-
-(Traffic since Oct 7th, 2023)
